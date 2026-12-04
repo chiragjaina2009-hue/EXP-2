@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 2 – OCC AND LOAD CHARACTERISTICS OF D.C. SHUNT GENERATOR
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |A chirag jain | **Reg. No.:** | 26008847 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 4/11/2026 | **Batch / Section:** | |
 
 ---
 
@@ -82,27 +82,23 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 | S. No. | Field current If (A) | Generated EMF Eg (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+| 1 | 0|0 |
+| 2 | 115|0.16 |
+| 3 | 120| 0.18|
+| 4 | 126| 0.20|
+| 5 |129 |0.21 |
+| 6 | 133|0.23 |
 
 ### B. Load test
 
 | S. No. | Load current IL (A) | Load voltage VL (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+| 1 |1.2 |220 |
+| 2 |2.8 |212 |
+| 3 |3.2 | 208|
+| 4 |3.6 |205 |
+| 5 |5.5 |200 |
+| 6 | 7|195 |
 
 ## FORMULA
 
@@ -111,16 +107,19 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 Eg – generated EMF (V); VL – terminal (load) voltage (V); Ia – armature current (A); IL – load current (A); If – field current (A); Ra – armature resistance (Ω).
 
 ## MODEL GRAPH
+<img width="1600" height="1025" alt="image" src="https://github.com/user-attachments/assets/d8ede11e-1aa8-4892-81b7-aea500ed4ed2" />
 
 ### A. Open circuit characteristics (If vs Eg)
 
-*[ Paste / draw the OCC graph here ]*
+<img width="914" height="779" alt="image" src="https://github.com/user-attachments/assets/92241b6b-6715-47ae-9b65-9a2a54cedb30" />
+
 
 **Figure 4:** Open circuit characteristics
 
 ### B. Load characteristics (IL vs VL)
 
-*[ Paste / draw the load characteristics graph here ]*
+<img width="1080" height="852" alt="image" src="https://github.com/user-attachments/assets/cadcca08-23b6-4661-95e4-bfc864dfa85f" />
+
 
 **Figure 5:** Load characteristics
 
